@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://htmlpreview.zhangshifeng.dev/sitemap.xml
