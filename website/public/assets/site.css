@@ -104,6 +104,8 @@ footer .wrap span{margin-right:auto}
 .doc table{margin-top:18px}
 .doc .faq p{margin:0}.doc .faq p+p,.doc .faq ul,.doc .faq ol{margin-top:10px}
 .doc .faq{margin-top:20px}
+.doc .get{background:var(--blue);color:#fff;margin-top:16px}.doc .get:hover{background:var(--deep)}
+.doc tbody th{white-space:normal;width:55%}
 .date{color:var(--sub);font-size:15px}
 
 @media(max-width:860px){

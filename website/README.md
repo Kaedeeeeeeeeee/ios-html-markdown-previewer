@@ -6,7 +6,7 @@ Static site for https://htmlpreview.zhangshifeng.dev (Japanese, English, Simplif
 - `build.py`: writes `public/`. Run it after every copy change and commit the result. Update `UPDATED` when the pages change.
 - `check.py`: checks links, hreflang pairs, canonicals, the sitemap and structured data.
 - `public/`: the only directory that `.github/workflows/website.yml` publishes.
-- `templates/guide-article.html`: template for future `/ja/guide/` articles. It is not published.
+- `content/guides_ja.py`: the Japanese guide articles. `build.py` turns each entry into `/ja/guide/<slug>/` and adds it to the guide index and the sitemap. Give every article its own `guide_<topic>` ct value.
 
 `docs/` contains internal material, so GitHub Pages must use the "GitHub Actions" source, never "Deploy from a branch".
 
