@@ -90,7 +90,7 @@ def home(faq):
 └ images/chart.png</pre></div><div><p>HTMLが別ファイルのCSSや画像を<code>images/chart.png</code>のような相対パスで参照していると、HTMLだけを開いても表示できません。</p><p>フォルダの並びを変えずに、HTML、CSS、画像を一つのZIPにまとめて開いてください。最初に開くページは、いちばん上の階層の<code>index.html</code>が優先されます。</p></div></div>
 <div><div><h3>ボタンやグラフが動かない</h3></div><div><p>「安全プレビュー」では、ページのJavaScriptを止めています。信頼できるファイルなら、画面下のモード切り替えから「インタラクティブ」を選んでください。</p><p>外部サイトへの移動とフォームの送信は、どちらのモードでもブロックします。</p></div></div>
 </div>
-<p class="note"><a href="%UP%ja/support/">そのほかの対処はサポートページへ</a></p>
+<p class="note"><a href="%UP%ja/support/">そのほかの対処はサポートページへ</a><br><a href="%UP%ja/guide/open-html-iphone/">アプリなしで開く方法は「iPhoneでHTMLファイルを開く方法」へ</a></p>
 </div></section>
 
 <section class="band tint" id="privacy"><div class="wrap">

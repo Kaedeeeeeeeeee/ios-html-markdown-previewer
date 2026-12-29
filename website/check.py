@@ -68,7 +68,8 @@ for path, page in pages.items():
     for link in page.links:
         target, fragment = urldefrag(link)
         if urlparse(link).scheme:
-            if "apps.apple.com" in link and "pt=128653551&ct=website&mt=8" not in link:
+            ct = r"guide_[a-z_]+" if "ja/guide/" in name.as_posix() else "website"
+            if "apps.apple.com" in link and not re.search(rf"\?pt=128653551&ct={ct}&mt=8$", link):
                 errors.append(f"{name}: App Store link without attribution")
             continue
         destination = local(target, path) if target else path
@@ -78,7 +79,11 @@ for path, page in pages.items():
             errors.append(f"{name}: missing anchor {link}")
     if str(name) == "404.html":
         continue
-    if set(page.alternates) != {"ja", "en", "zh-Hans", "x-default"}:
+    guide = name.as_posix().startswith("ja/guide/")  # Japanese only
+    if guide:
+        if page.alternates:
+            errors.append(f"{name}: hreflang on a Japanese-only page")
+    elif set(page.alternates) != {"ja", "en", "zh-Hans", "x-default"}:
         errors.append(f"{name}: hreflang set {sorted(page.alternates)}")
     elif page.alternates["x-default"] != page.alternates["ja"]:
         errors.append(f"{name}: x-default is not the Japanese page")
@@ -86,12 +91,14 @@ for path, page in pages.items():
         other = pages.get(published(url))
         if not other or other.canonical != url or other.alternates != page.alternates:
             errors.append(f"{name}: hreflang is not reciprocal for {url}")
-    if page.canonical not in page.alternates.values() or page.meta.get("og:url") != page.canonical:
+    own = {f"{BASE}/{name.parent.as_posix()}/"} if guide else page.alternates.values()
+    if page.canonical not in own or page.meta.get("og:url") != page.canonical:
         errors.append(f"{name}: canonical mismatch")
     if not published(page.meta.get("og:image", "/missing")).is_file():
         errors.append(f"{name}: og:image is missing")
     for block in page.blocks:
-        for item in json.loads(block):
+        data = json.loads(block)
+        for item in data if isinstance(data, list) else [data]:
             if "aggregateRating" in item:
                 errors.append(f"{name}: rating in structured data")
             for q in item.get("mainEntity", []):
