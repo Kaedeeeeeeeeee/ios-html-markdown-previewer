@@ -83,7 +83,7 @@ def home(faq):
 <section class="band"><div class="wrap">
 <h2>うまく表示されないとき</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>文字化けする</h3><p class="sample">隕狗ｩ肴嶌 → <b>見積書</b></p></div><div><p>ファイルの文字コードと、読み取り方が合っていないのが原因です。HTMLの中に<code>&lt;meta charset="UTF-8"&gt;</code>のような指定がないと起こりやすくなります。</p><p>確実なのは、ファイルをUTF-8で保存し直し、HTMLなら上の指定も入れてもらうことです。Markdown、CSV、YAMLはUTF-8とUTF-16、JSONはUTF-8に対応しています。Shift_JISのCSVなどは、UTF-8に変換してから開いてください。</p></div></div>
+<div><div><h3>文字化けする</h3><p class="sample">隕狗ｩ肴嶌 → <b>見積書</b></p></div><div><p>ファイルの文字コードと、読み取り方が合っていないのが原因です。HTMLの中に<code>&lt;meta charset="UTF-8"&gt;</code>のような指定がないと起こりやすくなります。</p><p>確実なのは、ファイルをUTF-8で保存し直し、HTMLなら上の指定も入れてもらうことです。指定が正しければ、Shift_JISのHTMLもそのまま読めます。</p><p>Markdown、CSV、YAMLはUTF-8とUTF-16、JSONはUTF-8に対応しています。Shift_JISのCSVなどは、UTF-8に変換してから開いてください。</p></div></div>
 <div><div><h3>画像が出ない、デザインが崩れる</h3><pre class="tree" aria-label="ZIPにまとめるフォルダの例">report.zip
 ├ index.html
 ├ css/style.css
@@ -114,7 +114,7 @@ def home(faq):
 <figure><div class="crop"><img loading="lazy" src="%UP%assets/ja-mermaid.webp" width="640" height="1391" alt="Mermaidファイルから描かれたフローチャート"></div><figcaption><b>Mermaid</b>テキストで書かれた図を、通信なしで描画します。</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="%UP%assets/ja-ipad.webp" width="1200" height="1601" alt="iPadの画面。左にファイルの一覧、右に開いたHTMLの週報が並んでいる"></div>
+<div class="crop"><img loading="lazy" src="%UP%assets/ja-ipad.webp" width="1200" height="1601" alt="iPadで開いたCSVの表。タスク、モデル、正答率などの列が広い画面に並んでいる"></div>
 <div><h3>読みかけも、よく使うファイルも</h3>
 <ul class="plain">
 <li>HTMLとMarkdownは、文書内の検索と見出しの目次に対応</li>
@@ -147,7 +147,7 @@ def home(faq):
 
 SUPPORT = [
     ("ファイルが開けません", "<p>まず拡張子を確かめてください。開けるのは.html、.htm、.md、.markdown、.json、.yaml、.yml、.csv、.tsv、.mmd、.mermaid、.svg、.zipです。</p><p>共有メニューから開けないときは、「“ファイル”に保存」を選んでから、アプリの「ファイルを開く」で選んでください。ZIPは「ZIPパッケージを開く」を使います。</p>"),
-    ("文字化けします", "<p>ファイルの文字コードが原因です。作成した人に、UTF-8で保存し直してもらうのが確実です。</p><ul><li>HTML：先頭の&lt;head&gt;の中に<code>&lt;meta charset=\"UTF-8\"&gt;</code>も入れてください。</li><li>Markdown、CSV、YAML、Mermaid：UTF-8またはUTF-16で保存してください。</li><li>JSON：UTF-8で保存してください。</li></ul><p>「テキストとしてデコードできません」と表示されるときも、同じ方法で直せます。</p>"),
+    ("文字化けします", "<p>ファイルの文字コードが原因です。作成した人に、UTF-8で保存し直してもらうのが確実です。</p><ul><li>HTML：先頭の&lt;head&gt;の中に<code>&lt;meta charset=\"UTF-8\"&gt;</code>も入れてください。Shift_JISやEUC-JPのHTMLも、文字コードの指定が正しければそのまま読めます。</li><li>Markdown、CSV、YAML、Mermaid：UTF-8またはUTF-16で保存してください。</li><li>JSON：UTF-8で保存してください。</li></ul><p>「テキストとしてデコードできません」と表示されるときも、同じ方法で直せます。</p>"),
     ("画像やデザインが表示されません", "<p>HTMLファイル一つだけを取り込むと、同じフォルダにあったCSSや画像は一緒に取り込まれません。フォルダの並びを保ったまま一つのZIPにまとめて開いてください。</p><p>パスは<code>images/chart.png</code>のような相対パスにします。<code>C:\\report\\chart.png</code>のような、パソコン内の場所を指すパスは使えません。</p><p>インターネット上の画像が出ないときは、通信と表示モードを確認してください。「安全プレビュー」では読み込みません。Markdownでは、どの場合もインターネット上の画像を読み込みません。</p>"),
     ("ZIPが開けません", "<p>次の条件を確かめてください。</p><ul><li>中にHTMLかMarkdownのファイルが入っている</li><li>ZIPが100MB以下で、展開後の合計が300MB以下</li><li>中のファイルが5,000個以下で、一つ100MB以下</li><li>パスワードが付いていない</li></ul><p>最初に表示するのは、いちばん上の階層のindex.htmlです。ない場合は、ほかのHTML、Markdownの順に探します。</p>"),
     ("ボタンやグラフが動きません", "<p>画面下のモード切り替えで「インタラクティブ」を選んでください。信頼できるファイルにだけ使うことをおすすめします。</p><p>外部サイトへのリンクとフォームの送信は、どちらのモードでも動きません。サーバーとのやり取りを前提に作られたページも、正しく動かないことがあります。</p>"),

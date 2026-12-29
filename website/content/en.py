@@ -83,7 +83,7 @@ def home(faq):
 <section class="band"><div class="wrap">
 <h2>When a file doesn’t look right</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>The text is garbled</h3><p class="sample">donâ€™t → <b>don’t</b></p></div><div><p>The file was saved in one text encoding and read in another. This is more likely when the HTML has no <code>&lt;meta charset="UTF-8"&gt;</code> line.</p><p>The reliable fix is to save the file again as UTF-8 and, for HTML, include that line. Markdown, CSV and YAML can be UTF-8 or UTF-16; JSON must be UTF-8. Convert files in older encodings such as Shift_JIS before opening them.</p></div></div>
+<div><div><h3>The text is garbled</h3><p class="sample">donâ€™t → <b>don’t</b></p></div><div><p>The file was saved in one text encoding and read in another. This is more likely when the HTML has no <code>&lt;meta charset="UTF-8"&gt;</code> line.</p><p>The reliable fix is to save the file again as UTF-8 and, for HTML, include that line. HTML in an older encoding is fine as long as it declares that encoding correctly.</p><p>Markdown, CSV and YAML can be UTF-8 or UTF-16; JSON must be UTF-8. Convert text and CSV files in older encodings such as Windows-1252 or Shift_JIS before opening them.</p></div></div>
 <div><div><h3>Images or styles are missing</h3><pre class="tree" aria-label="Example folder to compress as a ZIP">report.zip
 ├ index.html
 ├ css/style.css
@@ -114,7 +114,7 @@ def home(faq):
 <figure><div class="crop"><img loading="lazy" src="%UP%assets/en-mermaid.webp" width="640" height="1391" alt="Flowchart drawn from a Mermaid file"></div><figcaption><b>Mermaid</b>Diagrams written as text, drawn without a connection.</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="%UP%assets/en-ipad.webp" width="1200" height="1601" alt="iPad screen with the file list on the left and an HTML report open on the right"></div>
+<div class="crop"><img loading="lazy" src="%UP%assets/en-ipad.webp" width="1200" height="1601" alt="A CSV table open on iPad, with task, model and accuracy columns across the wide screen"></div>
 <div><h3>Your place, and your files, kept</h3>
 <ul class="plain">
 <li>Search within HTML and Markdown, and jump by heading</li>
@@ -147,7 +147,7 @@ def home(faq):
 
 SUPPORT = [
     ("My file won’t open", "<p>Check the extension first. The app opens .html, .htm, .md, .markdown, .json, .yaml, .yml, .csv, .tsv, .mmd, .mermaid, .svg and .zip.</p><p>If you can’t open it from a share menu, choose Save to Files, then select it with Open File in the app. For a ZIP, use Open ZIP Package.</p>"),
-    ("The text is garbled", "<p>The cause is the file’s text encoding. The reliable fix is to have it saved again as UTF-8.</p><ul><li>HTML: also include <code>&lt;meta charset=\"UTF-8\"&gt;</code> inside &lt;head&gt;.</li><li>Markdown, CSV, YAML, Mermaid: save as UTF-8 or UTF-16.</li><li>JSON: save as UTF-8.</li></ul><p>The same steps fix the message “Cannot decode … as text.”</p>"),
+    ("The text is garbled", "<p>The cause is the file’s text encoding. The reliable fix is to have it saved again as UTF-8.</p><ul><li>HTML: also include <code>&lt;meta charset=\"UTF-8\"&gt;</code> inside &lt;head&gt;. HTML in another encoding also works if it declares that encoding correctly.</li><li>Markdown, CSV, YAML, Mermaid: save as UTF-8 or UTF-16.</li><li>JSON: save as UTF-8.</li></ul><p>The same steps fix the message “Cannot decode … as text.”</p>"),
     ("Images or styles are missing", "<p>Importing a single HTML file does not bring along the CSS and images from its folder. Keep the folder layout, compress everything into one ZIP, and open the ZIP.</p><p>Use relative paths such as <code>images/chart.png</code>. A path to a place on a computer, such as <code>C:\\report\\chart.png</code>, will not work.</p><p>If images from the internet are missing, check your connection and the preview mode. Safe Preview does not load them. Markdown documents never load images from the internet.</p>"),
     ("A ZIP won’t open", "<p>Check that:</p><ul><li>it contains an HTML or Markdown file</li><li>the ZIP is 100 MB or less, and 300 MB or less once expanded</li><li>it holds no more than 5,000 files, each 100 MB or less</li><li>it has no password</li></ul><p>The first page is index.html at the top level. Without one, the app looks for another HTML file, then Markdown.</p>"),
     ("Buttons or charts don’t respond", "<p>Choose Interactive from the mode button at the bottom of the screen. We recommend it only for files you trust.</p><p>Links to other websites and form submissions do not work in either mode. Pages that depend on a server may not work properly.</p>"),

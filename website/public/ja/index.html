@@ -188,7 +188,7 @@
 <section class="band"><div class="wrap">
 <h2>うまく表示されないとき</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>文字化けする</h3><p class="sample">隕狗ｩ肴嶌 → <b>見積書</b></p></div><div><p>ファイルの文字コードと、読み取り方が合っていないのが原因です。HTMLの中に<code>&lt;meta charset="UTF-8"&gt;</code>のような指定がないと起こりやすくなります。</p><p>確実なのは、ファイルをUTF-8で保存し直し、HTMLなら上の指定も入れてもらうことです。Markdown、CSV、YAMLはUTF-8とUTF-16、JSONはUTF-8に対応しています。Shift_JISのCSVなどは、UTF-8に変換してから開いてください。</p></div></div>
+<div><div><h3>文字化けする</h3><p class="sample">隕狗ｩ肴嶌 → <b>見積書</b></p></div><div><p>ファイルの文字コードと、読み取り方が合っていないのが原因です。HTMLの中に<code>&lt;meta charset="UTF-8"&gt;</code>のような指定がないと起こりやすくなります。</p><p>確実なのは、ファイルをUTF-8で保存し直し、HTMLなら上の指定も入れてもらうことです。指定が正しければ、Shift_JISのHTMLもそのまま読めます。</p><p>Markdown、CSV、YAMLはUTF-8とUTF-16、JSONはUTF-8に対応しています。Shift_JISのCSVなどは、UTF-8に変換してから開いてください。</p></div></div>
 <div><div><h3>画像が出ない、デザインが崩れる</h3><pre class="tree" aria-label="ZIPにまとめるフォルダの例">report.zip
 ├ index.html
 ├ css/style.css
@@ -219,7 +219,7 @@
 <figure><div class="crop"><img loading="lazy" src="../assets/ja-mermaid.webp" width="640" height="1391" alt="Mermaidファイルから描かれたフローチャート"></div><figcaption><b>Mermaid</b>テキストで書かれた図を、通信なしで描画します。</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="../assets/ja-ipad.webp" width="1200" height="1601" alt="iPadの画面。左にファイルの一覧、右に開いたHTMLの週報が並んでいる"></div>
+<div class="crop"><img loading="lazy" src="../assets/ja-ipad.webp" width="1200" height="1601" alt="iPadで開いたCSVの表。タスク、モデル、正答率などの列が広い画面に並んでいる"></div>
 <div><h3>読みかけも、よく使うファイルも</h3>
 <ul class="plain">
 <li>HTMLとMarkdownは、文書内の検索と見出しの目次に対応</li>

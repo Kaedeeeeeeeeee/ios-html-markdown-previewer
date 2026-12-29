@@ -188,7 +188,7 @@
 <section class="band"><div class="wrap">
 <h2>When a file doesn’t look right</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>The text is garbled</h3><p class="sample">donâ€™t → <b>don’t</b></p></div><div><p>The file was saved in one text encoding and read in another. This is more likely when the HTML has no <code>&lt;meta charset="UTF-8"&gt;</code> line.</p><p>The reliable fix is to save the file again as UTF-8 and, for HTML, include that line. Markdown, CSV and YAML can be UTF-8 or UTF-16; JSON must be UTF-8. Convert files in older encodings such as Shift_JIS before opening them.</p></div></div>
+<div><div><h3>The text is garbled</h3><p class="sample">donâ€™t → <b>don’t</b></p></div><div><p>The file was saved in one text encoding and read in another. This is more likely when the HTML has no <code>&lt;meta charset="UTF-8"&gt;</code> line.</p><p>The reliable fix is to save the file again as UTF-8 and, for HTML, include that line. HTML in an older encoding is fine as long as it declares that encoding correctly.</p><p>Markdown, CSV and YAML can be UTF-8 or UTF-16; JSON must be UTF-8. Convert text and CSV files in older encodings such as Windows-1252 or Shift_JIS before opening them.</p></div></div>
 <div><div><h3>Images or styles are missing</h3><pre class="tree" aria-label="Example folder to compress as a ZIP">report.zip
 ├ index.html
 ├ css/style.css
@@ -219,7 +219,7 @@
 <figure><div class="crop"><img loading="lazy" src="../assets/en-mermaid.webp" width="640" height="1391" alt="Flowchart drawn from a Mermaid file"></div><figcaption><b>Mermaid</b>Diagrams written as text, drawn without a connection.</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="../assets/en-ipad.webp" width="1200" height="1601" alt="iPad screen with the file list on the left and an HTML report open on the right"></div>
+<div class="crop"><img loading="lazy" src="../assets/en-ipad.webp" width="1200" height="1601" alt="A CSV table open on iPad, with task, model and accuracy columns across the wide screen"></div>
 <div><h3>Your place, and your files, kept</h3>
 <ul class="plain">
 <li>Search within HTML and Markdown, and jump by heading</li>

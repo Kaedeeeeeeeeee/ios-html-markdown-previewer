@@ -188,7 +188,7 @@
 <section class="band"><div class="wrap">
 <h2>显示不正常时</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>出现乱码</h3><p class="sample">鎶ヤ环鍗� → <b>报价单</b></p></div><div><p>原因是文件的编码和读取时使用的编码不一致。HTML 里没有写 <code>&lt;meta charset="UTF-8"&gt;</code> 时更容易出现。</p><p>最可靠的办法是把文件重新保存为 UTF-8，HTML 还要加上这一行。Markdown、CSV 和 YAML 支持 UTF-8 和 UTF-16，JSON 支持 UTF-8。GBK 等其他编码的 CSV 或文本，请先转换成 UTF-8 再打开。</p></div></div>
+<div><div><h3>出现乱码</h3><p class="sample">鎶ヤ环鍗� → <b>报价单</b></p></div><div><p>原因是文件的编码和读取时使用的编码不一致。HTML 里没有写 <code>&lt;meta charset="UTF-8"&gt;</code> 时更容易出现。</p><p>最可靠的办法是把文件重新保存为 UTF-8，HTML 还要加上这一行。只要编码声明正确，GBK 的 HTML 也能直接读。</p><p>Markdown、CSV 和 YAML 支持 UTF-8 和 UTF-16，JSON 支持 UTF-8。GBK 等其他编码的 CSV 或文本，请先转换成 UTF-8 再打开。</p></div></div>
 <div><div><h3>图片不显示，排版错乱</h3><pre class="tree" aria-label="打包成 ZIP 的文件夹示例">report.zip
 ├ index.html
 ├ css/style.css
@@ -219,7 +219,7 @@
 <figure><div class="crop"><img loading="lazy" src="../assets/zh-hans-mermaid.webp" width="640" height="1391" alt="由 Mermaid 文件绘制的流程图"></div><figcaption><b>Mermaid</b>用文字写成的图表，不联网也能画出来。</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="../assets/zh-hans-ipad.webp" width="1200" height="1601" alt="iPad 界面，左侧是文件列表，右侧是打开的 HTML 周报"></div>
+<div class="crop"><img loading="lazy" src="../assets/zh-hans-ipad.webp" width="1200" height="1601" alt="在 iPad 上打开的 CSV 表格，任务、模型、准确率等列在大屏幕上排开"></div>
 <div><h3>读到哪里、常用什么，都留着</h3>
 <ul class="plain">
 <li>HTML 和 Markdown 支持文内搜索和标题目录</li>

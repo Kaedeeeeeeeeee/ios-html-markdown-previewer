@@ -83,7 +83,7 @@ def home(faq):
 <section class="band"><div class="wrap">
 <h2>显示不正常时</h2>
 <div class="fix" style="margin-top:36px">
-<div><div><h3>出现乱码</h3><p class="sample">鎶ヤ环鍗� → <b>报价单</b></p></div><div><p>原因是文件的编码和读取时使用的编码不一致。HTML 里没有写 <code>&lt;meta charset="UTF-8"&gt;</code> 时更容易出现。</p><p>最可靠的办法是把文件重新保存为 UTF-8，HTML 还要加上这一行。Markdown、CSV 和 YAML 支持 UTF-8 和 UTF-16，JSON 支持 UTF-8。GBK 等其他编码的 CSV 或文本，请先转换成 UTF-8 再打开。</p></div></div>
+<div><div><h3>出现乱码</h3><p class="sample">鎶ヤ环鍗� → <b>报价单</b></p></div><div><p>原因是文件的编码和读取时使用的编码不一致。HTML 里没有写 <code>&lt;meta charset="UTF-8"&gt;</code> 时更容易出现。</p><p>最可靠的办法是把文件重新保存为 UTF-8，HTML 还要加上这一行。只要编码声明正确，GBK 的 HTML 也能直接读。</p><p>Markdown、CSV 和 YAML 支持 UTF-8 和 UTF-16，JSON 支持 UTF-8。GBK 等其他编码的 CSV 或文本，请先转换成 UTF-8 再打开。</p></div></div>
 <div><div><h3>图片不显示，排版错乱</h3><pre class="tree" aria-label="打包成 ZIP 的文件夹示例">report.zip
 ├ index.html
 ├ css/style.css
@@ -114,7 +114,7 @@ def home(faq):
 <figure><div class="crop"><img loading="lazy" src="%UP%assets/zh-hans-mermaid.webp" width="640" height="1391" alt="由 Mermaid 文件绘制的流程图"></div><figcaption><b>Mermaid</b>用文字写成的图表，不联网也能画出来。</figcaption></figure>
 </div>
 <div class="wide">
-<div class="crop"><img loading="lazy" src="%UP%assets/zh-hans-ipad.webp" width="1200" height="1601" alt="iPad 界面，左侧是文件列表，右侧是打开的 HTML 周报"></div>
+<div class="crop"><img loading="lazy" src="%UP%assets/zh-hans-ipad.webp" width="1200" height="1601" alt="在 iPad 上打开的 CSV 表格，任务、模型、准确率等列在大屏幕上排开"></div>
 <div><h3>读到哪里、常用什么，都留着</h3>
 <ul class="plain">
 <li>HTML 和 Markdown 支持文内搜索和标题目录</li>
@@ -147,7 +147,7 @@ def home(faq):
 
 SUPPORT = [
     ("文件打不开", "<p>请先确认扩展名。支持 .html、.htm、.md、.markdown、.json、.yaml、.yml、.csv、.tsv、.mmd、.mermaid、.svg 和 .zip。</p><p>如果无法从共享菜单打开，请先选择“存储到‘文件’”，再用 App 里的“打开文件”选择。ZIP 请用“打开 ZIP 包”。</p>"),
-    ("出现乱码", "<p>原因是文件的编码。最可靠的办法是请制作者重新保存为 UTF-8。</p><ul><li>HTML：还要在 &lt;head&gt; 里加上 <code>&lt;meta charset=\"UTF-8\"&gt;</code>。</li><li>Markdown、CSV、YAML、Mermaid：保存为 UTF-8 或 UTF-16。</li><li>JSON：保存为 UTF-8。</li></ul><p>如果提示“无法将……解码为文本”，也用同样的办法解决。</p>"),
+    ("出现乱码", "<p>原因是文件的编码。最可靠的办法是请制作者重新保存为 UTF-8。</p><ul><li>HTML：还要在 &lt;head&gt; 里加上 <code>&lt;meta charset=\"UTF-8\"&gt;</code>。如果用的是 GBK 等其他编码，只要声明正确也能直接读。</li><li>Markdown、CSV、YAML、Mermaid：保存为 UTF-8 或 UTF-16。</li><li>JSON：保存为 UTF-8。</li></ul><p>如果提示“无法将……解码为文本”，也用同样的办法解决。</p>"),
     ("图片或样式不显示", "<p>只导入一个 HTML 文件时，同一文件夹里的 CSS 和图片不会一起导入。请保持文件夹结构，打包成一个 ZIP 再打开。</p><p>路径要用 <code>images/chart.png</code> 这样的相对路径。<code>C:\\report\\chart.png</code> 这种指向电脑内部位置的路径无法使用。</p><p>如果是网上的图片不显示，请检查网络和预览模式，“安全预览”不会加载它们。Markdown 在任何情况下都不加载网上的图片。</p>"),
     ("ZIP 打不开", "<p>请确认：</p><ul><li>里面有 HTML 或 Markdown 文件</li><li>ZIP 不超过 100 MB，解压后合计不超过 300 MB</li><li>文件不超过 5,000 个，每个不超过 100 MB</li><li>没有设置密码</li></ul><p>首先显示的是最外层的 index.html。如果没有，会依次寻找其他 HTML 和 Markdown 文件。</p>"),
     ("按钮或图表没有反应", "<p>请在屏幕下方的模式菜单中选择“交互模式”。建议只对可信的文件使用。</p><p>两种模式都不能跳转到外部网站，也不能提交表单。需要与服务器配合的网页可能无法正常工作。</p>"),

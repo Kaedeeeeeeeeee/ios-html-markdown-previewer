@@ -39,7 +39,7 @@
 <p>在 iPhone 和 iPad 上用 HTML 预览器打开文件遇到问题时，可以先看这里的解决办法。</p>
 <h2>遇到问题时</h2>
 <div class="faq"><details><summary>文件打不开</summary><div><p>请先确认扩展名。支持 .html、.htm、.md、.markdown、.json、.yaml、.yml、.csv、.tsv、.mmd、.mermaid、.svg 和 .zip。</p><p>如果无法从共享菜单打开，请先选择“存储到‘文件’”，再用 App 里的“打开文件”选择。ZIP 请用“打开 ZIP 包”。</p></div></details>
-<details><summary>出现乱码</summary><div><p>原因是文件的编码。最可靠的办法是请制作者重新保存为 UTF-8。</p><ul><li>HTML：还要在 &lt;head&gt; 里加上 <code>&lt;meta charset="UTF-8"&gt;</code>。</li><li>Markdown、CSV、YAML、Mermaid：保存为 UTF-8 或 UTF-16。</li><li>JSON：保存为 UTF-8。</li></ul><p>如果提示“无法将……解码为文本”，也用同样的办法解决。</p></div></details>
+<details><summary>出现乱码</summary><div><p>原因是文件的编码。最可靠的办法是请制作者重新保存为 UTF-8。</p><ul><li>HTML：还要在 &lt;head&gt; 里加上 <code>&lt;meta charset="UTF-8"&gt;</code>。如果用的是 GBK 等其他编码，只要声明正确也能直接读。</li><li>Markdown、CSV、YAML、Mermaid：保存为 UTF-8 或 UTF-16。</li><li>JSON：保存为 UTF-8。</li></ul><p>如果提示“无法将……解码为文本”，也用同样的办法解决。</p></div></details>
 <details><summary>图片或样式不显示</summary><div><p>只导入一个 HTML 文件时，同一文件夹里的 CSS 和图片不会一起导入。请保持文件夹结构，打包成一个 ZIP 再打开。</p><p>路径要用 <code>images/chart.png</code> 这样的相对路径。<code>C:\report\chart.png</code> 这种指向电脑内部位置的路径无法使用。</p><p>如果是网上的图片不显示，请检查网络和预览模式，“安全预览”不会加载它们。Markdown 在任何情况下都不加载网上的图片。</p></div></details>
 <details><summary>ZIP 打不开</summary><div><p>请确认：</p><ul><li>里面有 HTML 或 Markdown 文件</li><li>ZIP 不超过 100 MB，解压后合计不超过 300 MB</li><li>文件不超过 5,000 个，每个不超过 100 MB</li><li>没有设置密码</li></ul><p>首先显示的是最外层的 index.html。如果没有，会依次寻找其他 HTML 和 Markdown 文件。</p></div></details>
 <details><summary>按钮或图表没有反应</summary><div><p>请在屏幕下方的模式菜单中选择“交互模式”。建议只对可信的文件使用。</p><p>两种模式都不能跳转到外部网站，也不能提交表单。需要与服务器配合的网页可能无法正常工作。</p></div></details>
