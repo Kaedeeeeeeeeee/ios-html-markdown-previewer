@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML 预览器使用帮助｜打不开、乱码、图片不显示怎么办</title>
+<meta name="description" content="iPhone 和 iPad 应用“HTML 预览器”的使用帮助：文件打不开、出现乱码、图片或样式不显示、ZIP 限制、导出 PDF，以及联系方式。">
+<link rel="canonical" href="https://htmlpreview.zhangshifeng.dev/zh-hans/support/">
+<link rel="alternate" hreflang="ja" href="https://htmlpreview.zhangshifeng.dev/ja/support/">
+<link rel="alternate" hreflang="en" href="https://htmlpreview.zhangshifeng.dev/en/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://htmlpreview.zhangshifeng.dev/zh-hans/support/">
+<link rel="alternate" hreflang="x-default" href="https://htmlpreview.zhangshifeng.dev/ja/support/">
+<meta name="apple-itunes-app" content="app-id=6785794966">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTML 预览器">
+<meta property="og:title" content="HTML 预览器使用帮助｜打不开、乱码、图片不显示怎么办">
+<meta property="og:description" content="iPhone 和 iPad 应用“HTML 预览器”的使用帮助：文件打不开、出现乱码、图片或样式不显示、ZIP 限制、导出 PDF，以及联系方式。">
+<meta property="og:url" content="https://htmlpreview.zhangshifeng.dev/zh-hans/support/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://htmlpreview.zhangshifeng.dev/assets/og-zh-hans.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HTML 预览器图标和“收到的 HTML，直接当网页读”字样">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0067eb">
+<link rel="icon" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../zh-hans/"><img src="../../assets/icon.png" width="34" height="34" alt="">HTML 预览器</a>
+<nav class="nav" aria-label="菜单"><a href="../../zh-hans/#files">支持的文件</a><a href="../../zh-hans/#open">打开方法</a><a href="../../zh-hans/support/">使用帮助</a></nav>
+<nav class="langs" aria-label="语言"><a href="../../ja/support/" lang="ja" hreflang="ja">日本語</a><a href="../../en/support/" lang="en" hreflang="en">English</a><a href="../../zh-hans/support/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></nav>
+</div></header>
+<main id="main" class="wrap doc">
+<h1>使用帮助</h1>
+<p>在 iPhone 和 iPad 上用 HTML 预览器打开文件遇到问题时，可以先看这里的解决办法。</p>
+<h2>遇到问题时</h2>
+<div class="faq"><details><summary>文件打不开</summary><div><p>请先确认扩展名。支持 .html、.htm、.md、.markdown、.json、.yaml、.yml、.csv、.tsv、.mmd、.mermaid、.svg 和 .zip。</p><p>如果无法从共享菜单打开，请先选择“存储到‘文件’”，再用 App 里的“打开文件”选择。ZIP 请用“打开 ZIP 包”。</p></div></details>
+<details><summary>出现乱码</summary><div><p>原因是文件的编码。最可靠的办法是请制作者重新保存为 UTF-8。</p><ul><li>HTML：还要在 &lt;head&gt; 里加上 <code>&lt;meta charset="UTF-8"&gt;</code>。如果用的是 GBK 等其他编码，只要声明正确也能直接读。</li><li>Markdown、CSV、YAML、Mermaid：保存为 UTF-8 或 UTF-16。</li><li>JSON：保存为 UTF-8。</li></ul><p>如果提示“无法将……解码为文本”，也用同样的办法解决。</p></div></details>
+<details><summary>图片或样式不显示</summary><div><p>只导入一个 HTML 文件时，同一文件夹里的 CSS 和图片不会一起导入。请保持文件夹结构，打包成一个 ZIP 再打开。</p><p>路径要用 <code>images/chart.png</code> 这样的相对路径。<code>C:\report\chart.png</code> 这种指向电脑内部位置的路径无法使用。</p><p>如果是网上的图片不显示，请检查网络和预览模式，“安全预览”不会加载它们。Markdown 在任何情况下都不加载网上的图片。</p></div></details>
+<details><summary>ZIP 打不开</summary><div><p>请确认：</p><ul><li>里面有 HTML 或 Markdown 文件</li><li>ZIP 不超过 100 MB，解压后合计不超过 300 MB</li><li>文件不超过 5,000 个，每个不超过 100 MB</li><li>没有设置密码</li></ul><p>首先显示的是最外层的 index.html。如果没有，会依次寻找其他 HTML 和 Markdown 文件。</p></div></details>
+<details><summary>按钮或图表没有反应</summary><div><p>请在屏幕下方的模式菜单中选择“交互模式”。建议只对可信的文件使用。</p><p>两种模式都不能跳转到外部网站，也不能提交表单。需要与服务器配合的网页可能无法正常工作。</p></div></details>
+<details><summary>点了链接没有打开</summary><div><p>为了安全，App 会阻止跳转到外部网站。在 Markdown 中轻点链接可以复制网址，再粘贴到 Safari 打开。ZIP 内页面之间的链接可以正常跳转。</p></div></details>
+<details><summary>CSV 只显示了一部分</summary><div><p>表格显示前 500 行。在模式菜单中选择“原始文本”，可以查看其余内容。</p></div></details>
+<details><summary>JSON 的结构不显示</summary><div><p>如果有语法错误，App 会指出所在的行和列。不支持带注释或末尾逗号的 JSONC。超过 2 MB 的文件只显示部分源码。</p></div></details>
+<details><summary>怎样导出 PDF？</summary><div><p>打开 HTML 或 Markdown，轻点分享按钮，选择“导出 PDF”。请等页面加载完再操作。“原始文本”模式下不能导出，会动的内容在 PDF 中是静止的。</p></div></details>
+<details><summary>怎样删除导入的文件？</summary><div><p>在列表中向左轻扫文件即可删除。要全部删除，请前往“设置”，选择“清除已导入文件”。删除的只是 App 里的副本，“文件”等处的原文件会保留。</p></div></details></div>
+<h2>联系我们</h2>
+<p>如果还是没有解决，请发邮件到 <a href="mailto:f.shera.09@gmail.com">f.shera.09@gmail.com</a>。附上这些信息，会更容易找到原因：</p>
+<ul><li>App 版本，以及 iOS 或 iPadOS 版本</li><li>设备型号</li><li>文件扩展名，以及从哪个 App 打开</li><li>当时的预览模式和显示的提示</li></ul>
+<p>请不要发送含有个人信息或机密内容的文件。</p>
+<p><a href="https://gist.github.com/Kaedeeeeeeeeee/394a005738e00a0f72bf9bd3a5abd59c">以前的支持页面（英文，GitHub）</a></p>
+</main>
+<footer><div class="wrap"><span>© 2026 Shifeng Zhang</span><a href="../../zh-hans/support/">使用帮助</a><a href="../../zh-hans/privacy/">隐私政策</a><a href="mailto:f.shera.09@gmail.com">联系我们</a></div></footer>
+</body>
+</html>

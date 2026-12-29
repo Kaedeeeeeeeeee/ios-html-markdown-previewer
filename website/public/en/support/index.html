@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Previewer Support | Files that won’t open, garbled text, missing images</title>
+<meta name="description" content="Help for HTML Previewer on iPhone and iPad: files that won’t open, garbled text, missing images or styles, ZIP limits, PDF export, and how to contact us.">
+<link rel="canonical" href="https://htmlpreview.zhangshifeng.dev/en/support/">
+<link rel="alternate" hreflang="ja" href="https://htmlpreview.zhangshifeng.dev/ja/support/">
+<link rel="alternate" hreflang="en" href="https://htmlpreview.zhangshifeng.dev/en/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://htmlpreview.zhangshifeng.dev/zh-hans/support/">
+<link rel="alternate" hreflang="x-default" href="https://htmlpreview.zhangshifeng.dev/ja/support/">
+<meta name="apple-itunes-app" content="app-id=6785794966">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTML Previewer">
+<meta property="og:title" content="HTML Previewer Support | Files that won’t open, garbled text, missing images">
+<meta property="og:description" content="Help for HTML Previewer on iPhone and iPad: files that won’t open, garbled text, missing images or styles, ZIP limits, PDF export, and how to contact us.">
+<meta property="og:url" content="https://htmlpreview.zhangshifeng.dev/en/support/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://htmlpreview.zhangshifeng.dev/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HTML Previewer icon with the words “Read the HTML file, not the code.”">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0067eb">
+<link rel="icon" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../en/"><img src="../../assets/icon.png" width="34" height="34" alt="">HTML Previewer</a>
+<nav class="nav" aria-label="Menu"><a href="../../en/#files">File types</a><a href="../../en/#open">How to open</a><a href="../../en/support/">Support</a></nav>
+<nav class="langs" aria-label="Language"><a href="../../ja/support/" lang="ja" hreflang="ja">日本語</a><a href="../../en/support/" lang="en" hreflang="en" aria-current="true">English</a><a href="../../zh-hans/support/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav>
+</div></header>
+<main id="main" class="wrap doc">
+<h1>Support</h1>
+<p>What to do when a file doesn’t open or display correctly in HTML Previewer for iPhone and iPad, and how to reach us.</p>
+<h2>Common problems</h2>
+<div class="faq"><details><summary>My file won’t open</summary><div><p>Check the extension first. The app opens .html, .htm, .md, .markdown, .json, .yaml, .yml, .csv, .tsv, .mmd, .mermaid, .svg and .zip.</p><p>If you can’t open it from a share menu, choose Save to Files, then select it with Open File in the app. For a ZIP, use Open ZIP Package.</p></div></details>
+<details><summary>The text is garbled</summary><div><p>The cause is the file’s text encoding. The reliable fix is to have it saved again as UTF-8.</p><ul><li>HTML: also include <code>&lt;meta charset="UTF-8"&gt;</code> inside &lt;head&gt;. HTML in another encoding also works if it declares that encoding correctly.</li><li>Markdown, CSV, YAML, Mermaid: save as UTF-8 or UTF-16.</li><li>JSON: save as UTF-8.</li></ul><p>The same steps fix the message “Cannot decode … as text.”</p></div></details>
+<details><summary>Images or styles are missing</summary><div><p>Importing a single HTML file does not bring along the CSS and images from its folder. Keep the folder layout, compress everything into one ZIP, and open the ZIP.</p><p>Use relative paths such as <code>images/chart.png</code>. A path to a place on a computer, such as <code>C:\report\chart.png</code>, will not work.</p><p>If images from the internet are missing, check your connection and the preview mode. Safe Preview does not load them. Markdown documents never load images from the internet.</p></div></details>
+<details><summary>A ZIP won’t open</summary><div><p>Check that:</p><ul><li>it contains an HTML or Markdown file</li><li>the ZIP is 100 MB or less, and 300 MB or less once expanded</li><li>it holds no more than 5,000 files, each 100 MB or less</li><li>it has no password</li></ul><p>The first page is index.html at the top level. Without one, the app looks for another HTML file, then Markdown.</p></div></details>
+<details><summary>Buttons or charts don’t respond</summary><div><p>Choose Interactive from the mode button at the bottom of the screen. We recommend it only for files you trust.</p><p>Links to other websites and form submissions do not work in either mode. Pages that depend on a server may not work properly.</p></div></details>
+<details><summary>Nothing opens when I tap a link</summary><div><p>Links to other websites are blocked for safety. In Markdown, tapping a link lets you copy its address to paste into Safari. Links between pages inside a ZIP work normally.</p></div></details>
+<details><summary>Only part of my CSV is shown</summary><div><p>The table shows the first 500 rows. Choose Raw Text from the mode button to read the rest.</p></div></details>
+<details><summary>The JSON structure isn’t shown</summary><div><p>If there is a syntax error, the app points to its line and column. JSONC, with comments or trailing commas, is not supported. For files over 2 MB, only part of the source is shown.</p></div></details>
+<details><summary>How do I export a PDF?</summary><div><p>Open an HTML or Markdown document, tap the share button and choose Export PDF. Wait until the page has finished loading. Export is not available in Raw Text, and moving parts become still in the PDF.</p></div></details>
+<details><summary>How do I delete imported files?</summary><div><p>Swipe left on a file in the list. To remove everything, go to Settings and choose Clear Imported Files. This deletes the app’s copies only; your originals in Files or elsewhere remain.</p></div></details></div>
+<h2>Contact</h2>
+<p>If that doesn’t help, email <a href="mailto:f.shera.09@gmail.com">f.shera.09@gmail.com</a>. These details help us find the cause:</p>
+<ul><li>App version, and iOS or iPadOS version</li><li>Device model</li><li>File extension, and the app you opened it from</li><li>The preview mode you were using and any message shown</li></ul>
+<p>Please don’t send files that contain personal or confidential information.</p>
+<p><a href="https://gist.github.com/Kaedeeeeeeeeee/394a005738e00a0f72bf9bd3a5abd59c">Previous support page (GitHub)</a></p>
+</main>
+<footer><div class="wrap"><span>© 2026 Shifeng Zhang</span><a href="../../en/support/">Support</a><a href="../../en/privacy/">Privacy Policy</a><a href="mailto:f.shera.09@gmail.com">Contact</a></div></footer>
+</body>
+</html>
